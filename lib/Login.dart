@@ -32,7 +32,7 @@ class _LoginState extends State<Login> {
    }
   }
   void login()async{
-    if(username.text=='admin' && password.text=='1234'){
+    if(username.text=='rifana' && password.text=='12345'){
       SharedPreferences prefs=await SharedPreferences.getInstance();
       await prefs.setBool('isLogged', true);
 
